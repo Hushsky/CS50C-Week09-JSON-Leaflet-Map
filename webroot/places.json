@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Luther Burbank Home & Gardens",
+    "description": "Historic home and gardens dedicated to horticulturist Luther Burbank.",
+    "latitude": 38.4486,
+    "longitude": -122.7076
+  },
+  {
+    "title": "Railroad Square Historic District",
+    "description": "Shops, cafes, and preserved historic architecture in downtown Santa Rosa.",
+    "latitude": 38.4453,
+    "longitude": -122.7163
+  },
+  {
+    "title": "Santa Rosa Rural Cemetery",
+    "description": "A peaceful cemetery with notable local history and mature landscaping.",
+    "latitude": 38.4369,
+    "longitude": -122.7135
+  },
+  {
+    "title": "Howarth Park",
+    "description": "Family-friendly park with trails, a lake, and recreation facilities.",
+    "latitude": 38.4546,
+    "longitude": -122.6676
+  },
+  {
+    "title": "Spring Lake Regional Park",
+    "description": "Regional park known for boating, hiking, and scenic water views.",
+    "latitude": 38.4472,
+    "longitude": -122.6421
+  },
+  {
+    "title": "Annadel State Park",
+    "description": "Large state park offering hiking and mountain biking through oak woodlands.",
+    "latitude": 38.4253,
+    "longitude": -122.6075
+  },
+  {
+    "title": "Charles M. Schulz Museum",
+    "description": "Museum celebrating the life and artwork of Peanuts creator Charles Schulz.",
+    "latitude": 38.7936,
+    "longitude": -122.803
+  },
+  {
+    "title": "Safari West",
+    "description": "Wildlife preserve and safari adventure featuring exotic animals.",
+    "latitude": 38.4756,
+    "longitude": -122.7172
+  },
+  {
+    "title": "Snoopy's Home Ice",
+    "description": "Ice arena and community gathering place with Peanuts-themed charm.",
+    "latitude": 38.4607,
+    "longitude": -122.7248
+  },
+  {
+    "title": "Taylor Mountain Regional Park",
+    "description": "Regional park with panoramic trails and open-space preserve areas.",
+    "latitude": 38.4018,
+    "longitude": -122.6897
+  }
+]

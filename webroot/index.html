@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CS50C Week 09 - JSON Leaflet Map</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div id="map" aria-label="Interactive map"></div>
+      <div class="panel">
+        <h1>Santa Rosa Places (Loaded from JSON)</h1>
+        <div class="meta">
+          Map centered at <code id="center-coords"></code>
+          <br />
+          Click any marker to open place information.
+        </div>
+        <div id="status" class="status">Waiting for map to load...</div>
+        <div id="extra" class="status" style="margin-top: 10px;">
+          Marker data is loaded from <code>places.json</code>.
+        </div>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
+
